@@ -58,6 +58,7 @@ neverallow {
   -vendor_qtidataservices_app
   -vendor_hal_dpmQmiMgr
   -vendor_qms
+  -vendor_hal_imsrtp
   -vendor_qvrd_vndr
   -vendor_sxrd_vndr
   userdebug_or_eng(` -vendor_hal_diaghal')
