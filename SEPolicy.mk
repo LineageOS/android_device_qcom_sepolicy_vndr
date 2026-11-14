@@ -31,10 +31,12 @@ ifeq (,$(filter sdm845 sdm710, $(TARGET_BOARD_PLATFORM)))
        $(SEPOLICY_PATH)/generic/vendor/common/attribute \
        $(SEPOLICY_PATH)/qva/vendor/common
 
-    ifneq (,$(filter taro, $(TARGET_BOARD_PLATFORM)))
-      BOARD_VENDOR_SEPOLICY_DIRS += \
-         $(SEPOLICY_PATH)/generic/vendor/compat \
-         $(SEPOLICY_PATH)/qva/vendor/compat
+    ifneq (,$(filter parrot taro, $(TARGET_BOARD_PLATFORM)))
+      ifeq ($(call math_lt_or_eq,$(BOARD_SHIPPING_API_LEVEL),202404),true)
+        BOARD_VENDOR_SEPOLICY_DIRS += \
+           $(SEPOLICY_PATH)/generic/vendor/compat \
+           $(SEPOLICY_PATH)/qva/vendor/compat
+      endif
     endif
 
     ifeq ($(TARGET_SEPOLICY_DIR),)
