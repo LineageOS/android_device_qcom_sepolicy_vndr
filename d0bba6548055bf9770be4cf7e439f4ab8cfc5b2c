@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a5a6e168_c86e695e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-12-04T20:06:36Z",
+      "side": 1,
+      "message": "https://review.lineageos.org/c/LineageOS/android_device_qcom_sepolicy_vndr/+/517045",
+      "revId": "d0bba6548055bf9770be4cf7e439f4ab8cfc5b2c",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
