@@ -88,6 +88,7 @@ neverallow { domain
 - hal_sensors_default
 - hal_camera_default
 - hal_audio_default
+- hal_fingerprint_default
 userdebug_or_eng(` -vendor_usta_app')
 userdebug_or_eng(` -vendor_ustaservice_app')
 userdebug_or_eng(` -vendor_sysmonapp_app_test')
