@@ -26,3 +26,6 @@
 # IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 hal_client_domain(vendor_wfdservice, vendor_wifidisplayhalservice);
+
+dontaudit vendor_wfdservice default_android_service:service_manager find;
+
