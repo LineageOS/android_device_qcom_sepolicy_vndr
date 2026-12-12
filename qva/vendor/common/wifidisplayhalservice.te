@@ -76,6 +76,7 @@ binder_call(vendor_wifidisplayhalservice_qti, mediacodec);
 allow vendor_wifidisplayhalservice_qti self:udp_socket create_socket_perms;
 # ioctlcmd=8bff,8912
 allowxperm vendor_wifidisplayhalservice_qti self:udp_socket ioctl priv_sock_ioctls;
+allow vendor_wifidisplayhalservice_qti self:capability net_raw;
 
 #Allow access to proc/net/arp
 allow vendor_wifidisplayhalservice_qti proc_net:file r_file_perms;
