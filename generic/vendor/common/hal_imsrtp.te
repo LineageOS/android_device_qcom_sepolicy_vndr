@@ -55,6 +55,8 @@ r_dir_file(vendor_hal_imsrtp, vendor_sysfs_diag)
 get_prop(vendor_hal_imsrtp, vendor_ims_prop)
 binder_call(vendor_hal_imsrtp, vendor_qtelephony)
 
+allow vendor_hal_imsrtphal_client vendor_hal_imsrtp_hwservice:hwservice_manager find;
+
 crash_dump_fallback(vendor_hal_imsrtp)
 
 #AIDL sepolicy rules
