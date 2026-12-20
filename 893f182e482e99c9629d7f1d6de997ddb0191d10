@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "daca8921_99f192f6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 35315
+      },
+      "writtenOn": "2026-12-20T16:46:34Z",
+      "side": 1,
+      "message": "I\u0027m sure imsvtdaemon needs it to work, but I didn\u0027t find the upstream commit in clo",
+      "revId": "893f182e482e99c9629d7f1d6de997ddb0191d10",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
