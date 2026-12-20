@@ -16,6 +16,23 @@
       "message": "waiting for clo to open-source kailua\u0027s qssi17 would be better",
       "revId": "907461f6598e4a4673e75ef877047200006e4614",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "409f9d87_a12b7d7e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-20T16:28:25Z",
+      "side": 1,
+      "message": "You messed up commit metadata.",
+      "revId": "907461f6598e4a4673e75ef877047200006e4614",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
