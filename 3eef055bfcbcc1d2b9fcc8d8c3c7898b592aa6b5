@@ -16,6 +16,24 @@
       "message": "https://git.codelinaro.org/clo/la/device/qcom/sepolicy_vndr/-/commit/c481d80861f2df3fdb4dbb55b30b3d18db3b7727",
       "revId": "3eef055bfcbcc1d2b9fcc8d8c3c7898b592aa6b5",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c1f24835_d0065fab",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-20T16:38:42Z",
+      "side": 1,
+      "message": "See commit date: https://review.lineageos.org/c/LineageOS/android_device_qcom_sepolicy_vndr/+/520463/1..2",
+      "parentUuid": "575caf43_9212ed01",
+      "revId": "3eef055bfcbcc1d2b9fcc8d8c3c7898b592aa6b5",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
