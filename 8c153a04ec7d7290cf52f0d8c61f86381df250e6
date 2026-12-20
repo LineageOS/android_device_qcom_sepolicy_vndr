@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "06f7d1ce_de1f0632",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-20T16:30:42Z",
+      "side": 1,
+      "message": "This is just reverting: https://github.com/LineageOS/android_device_qcom_sepolicy_vndr/commit/5eb15eb33f40901d85b43078239800d46db5c0e7",
+      "revId": "8c153a04ec7d7290cf52f0d8c61f86381df250e6",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
