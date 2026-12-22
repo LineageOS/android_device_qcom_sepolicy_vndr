@@ -16,6 +16,24 @@
       "message": "Why is there a mention to sm8450 in the commit message while the change is uploaded to the sm8750 branch?",
       "revId": "ef2db191b2fc93f17b6e1d868b183cec4dd40aba",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b67b14e2_c3a61e25",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-22T15:47:35Z",
+      "side": 1,
+      "message": "Is it for sm8450-6.6 by any chance?",
+      "parentUuid": "3ea07937_efdcc1de",
+      "revId": "ef2db191b2fc93f17b6e1d868b183cec4dd40aba",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
